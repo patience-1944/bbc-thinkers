@@ -1,0 +1,120 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+    font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height:1.45;color:#222;
+    text-align: center;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:1rem;
+}
+
+/* Header / Navbar */
+.site-header{
+    background:#fff;
+    border-bottom:1px solid #eee;
+    position:fixed;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    width:100%;
+}
+
+div a{
+    margin-right:100px;
+}
+
+.nav-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:.5rem 1rem;
+}
+
+.logo{
+    font-weight:700;
+    color:#0b5;
+    letter-spacing:.5px;
+    text-decoration:none;
+    font-size:1.25rem
+}
+
+.main-nav{
+    display:flex;
+    gap:.5rem
+}
+
+.nav-btn{
+    display:inline-block;
+    padding:.5rem .9rem;
+    border-radius:6px;
+    background:transparent;
+    color:#333;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:all .15s ease
+}
+
+.nav-btn:hover{
+    background:#f3f4f6;
+    color:#000;
+    transform:translateY(-1px)
+}
+
+.nav-btn.active{
+    background:#0b5;
+    color:#fff;
+    border-color:#0b5
+}
+
+/* Responsive: stack nav on small screens */
+@media (max-width:600px){
+  .nav-container{
+    flex-direction:column;
+    align-items:flex-start
+}
+
+
+.main-nav{
+    width:100%;
+    display:flex;gap:.4rem;
+    flex-wrap:wrap;
+    margin-top:.6rem
+}
+
+.nav-btn{
+    flex:1;
+    text-align:center
+}
+}
+
+.history-section,
+.mission-section,
+.vision-section,
+.Objectives {
+    margin-top: 70px;
+    width: 100%;
+    text-align: center;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* HERO SECTION */
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center}
+
+
+
+.hero-image{max-width:90%;height:auto;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,0.06);
+margin-left:30px;
+}
+
+ul li{
+    margin: 1em 0;
+    text-align: center;
+    list-style: none;
+}
